@@ -2,7 +2,7 @@
 
 Contacts, deals, follow-ups and invoices in one small Rust program with a web dashboard and sign-in.
 
-![Deals on a board, from new to negotiation](docs/crm.jpg)
+![Deals on a board, from new to negotiation](/docs/crm.jpg)
 
 ## What it does
 
@@ -22,7 +22,7 @@ It is inspired by Twenty and written from scratch.
 
 # Included: invoices
 
-![Invoices with their status and what is owed](docs/invoices.jpg)
+![Invoices with their status and what is owed](/docs/invoices.jpg)
 
 ## What it does
 
