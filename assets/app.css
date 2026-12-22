@@ -195,3 +195,12 @@ fieldset { border: 0; padding: 0; margin: 0 0 1rem; } legend { font-weight: 550;
 .ends { display: flex; justify-content: space-between; margin-top: .35rem; }
 .share { display: block; width: 100%; min-width: 90px; height: 14px; } .share rect { fill: var(--chart); }
 .share-cell { width: 55%; }
+.chat { max-width: 560px; margin: 0 auto; padding: 1.5rem 1rem 3rem; } .chat .brand { padding: 0 0 1.25rem; }
+.talk { display: flex; flex-direction: column; align-items: flex-start; gap: .55rem; margin-bottom: 1rem; }
+.talk p { max-width: 85%; padding: .65rem .95rem; border-radius: 16px; background: var(--surface); border: 1px solid var(--line); white-space: pre-line; overflow-wrap: anywhere; }
+.talk .mine { align-self: flex-end; background: var(--primary); border-color: var(--primary); color: var(--on-primary); }
+.chat .options { display: flex; flex-wrap: wrap; gap: .5rem; justify-content: flex-end; }
+.chat .options .btn { border-color: var(--primary); }
+.reply { display: flex; gap: .5rem; align-items: center; } .reply input { margin: 0; flex: 1; min-width: 0; min-height: 44px; } .reply .btn { min-height: 44px; }
+@media (min-width: 700px) { .steady { flex-wrap: nowrap; } }
+.jump-rows { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem .6rem; margin-bottom: 1rem; } .jump-rows input, .jump-rows select { margin: 0; }
