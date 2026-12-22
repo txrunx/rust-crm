@@ -212,7 +212,7 @@ pub fn confirm(title: &str, text: &str, button: &str, back: &str) -> Markup {
 }
 
 /// Black or white, whichever reads better on `hex` (a checked "#rrggbb").
-fn ink_on(hex: &str) -> &'static str {
+pub fn ink_on(hex: &str) -> &'static str {
     let part = |i: usize| {
         let c = f64::from(u8::from_str_radix(&hex[i..i + 2], 16).unwrap_or(0)) / 255.0;
         if c <= 0.04045 { c / 12.92 } else { ((c + 0.055) / 1.055).powf(2.4) }
