@@ -204,3 +204,9 @@ fieldset { border: 0; padding: 0; margin: 0 0 1rem; } legend { font-weight: 550;
 .reply { display: flex; gap: .5rem; align-items: center; } .reply input { margin: 0; flex: 1; min-width: 0; min-height: 44px; } .reply .btn { min-height: 44px; }
 @media (min-width: 700px) { .steady { flex-wrap: nowrap; } }
 .jump-rows { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: .5rem .6rem; margin-bottom: 1rem; } .jump-rows input, .jump-rows select { margin: 0; }
+.paper { width: 100%; height: 72vh; border: 1px solid var(--line); border-radius: 8px; background: var(--surface); } @media (max-width: 700px) { .paper { display: none; } }
+.signing { max-width: 860px; margin: 0 auto; padding: 1.5rem 1rem 3rem; } .signing .brand { padding: 0 0 1.25rem; } .signing h1 { margin-bottom: .75rem; }
+.signature { font: italic 1.6rem Georgia, "Times New Roman", serif; } input.signature { font-size: 1.4rem; }
+.people-rows { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.3fr); gap: .5rem .6rem; margin-bottom: 1rem; } .people-rows input { margin: 0; }
+input[type="file"] { padding: .6rem; }
+.pre { white-space: pre-line; overflow-wrap: anywhere; }

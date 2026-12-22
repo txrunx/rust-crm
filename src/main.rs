@@ -8,6 +8,7 @@ mod db;
 mod error;
 mod export;
 mod input;
+mod paper;
 mod money;
 #[cfg(test)]
 mod tests;
