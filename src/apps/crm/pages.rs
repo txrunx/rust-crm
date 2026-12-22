@@ -2,7 +2,8 @@
 
 use super::*;
 use crate::clients::Search;
-use crate::input::{currency_select, search_box, select_id};
+use crate::input::{search_box, select_id};
+use crate::money::currency_select;
 use crate::export::{csv_file, Cell::{Plain, Text}};
 use crate::clock;
 use crate::ui::{badge, confirm, error_text, field, heading, select, stat, Page, PageResult, Visitor};

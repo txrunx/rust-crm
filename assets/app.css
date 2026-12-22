@@ -87,6 +87,7 @@ td a:hover { text-decoration: underline; }
 .chart .grid { stroke: var(--line); }
 .chart .line { fill: none; stroke: var(--chart); stroke-width: 2; stroke-linejoin: round; stroke-linecap: round; }
 .chart .dot { fill: var(--chart); stroke: var(--surface); stroke-width: 2; }
+.chart .column { fill: var(--chart); }
 .chart .outage { fill: var(--critical); }
 /* Each point owns a full-height strip; hovering it shows its line, dot and values. */
 .chart .hit { fill: transparent; }
@@ -133,6 +134,10 @@ details .diff { margin-top: .75rem; }
 .deal .btn { margin-top: .55rem; min-height: 32px; padding: .2rem .7rem; font-size: .88rem; }
 .deal .error { margin: 0; } td .error { margin: 0; }
 .wide { min-width: 200px; overflow-wrap: anywhere; }
+.copy { user-select: all; font-weight: 600; overflow-wrap: anywhere; }
+.qr { display: flex; flex-wrap: wrap; gap: 1.25rem; align-items: center; }
+.qr img { width: 148px; height: 148px; border-radius: 6px; background: #fff; }
+.halves { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 0 1.25rem; align-items: start; }
 .note { border-top: 1px solid var(--line); margin-top: 1rem; padding-top: .8rem; }
 .link { border: 0; background: none; padding: 0; color: inherit; font: inherit; text-decoration: underline; cursor: pointer; }
 .between h2 { margin: 0; }

@@ -171,9 +171,9 @@ fn known_stage(config: &Config, stage: &str) -> Result<String> {
 impl DealInput {
     fn apply(&self, w: &Writer, config: &Config, deal: &mut Deal) -> Result<()> {
         deal.title = input::required(&self.title, "Title", 200)?;
-        let decimals = input::currency_decimals(&self.currency)?;
+        let decimals = money::currency_decimals(&self.currency)?;
         deal.currency = self.currency.clone();
-        deal.value = if self.value.trim().is_empty() { 0 } else { input::amount(&self.value, "Value", decimals)? };
+        deal.value = if self.value.trim().is_empty() { 0 } else { money::amount(&self.value, "Value", decimals)? };
         if deal.value < 0 {
             return Err(AppError::invalid("Value can't be below zero"));
         }
@@ -387,7 +387,7 @@ async fn invoice_deal(State(app): State<App>, user: User, Path(id): Path<u64>) -
                 return Err(AppError::conflict("This deal already has an invoice"));
             }
         }
-        let price = money::plain(deal.value, input::currency_decimals(&deal.currency)?);
+        let price = money::plain(deal.value, money::currency_decimals(&deal.currency)?);
         let line = LineInput { description: deal.title.clone(), quantity: "1".into(), price };
         let draft = InvoiceInput {
             client_id: deal.client_id, currency: deal.currency.clone(), lines: vec![line], ..InvoiceInput::default()

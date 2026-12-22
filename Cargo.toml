@@ -19,9 +19,6 @@ sha2 = "0.11"
 tokio = { version = "1", features = ["macros", "rt-multi-thread", "net", "time", "sync", "signal"] }
 toml = "1"
 
-[dev-dependencies]
-reqwest = { version = "0.13", default-features = false, features = ["native-tls", "json"] }
-
 # Small build folder: no debug symbols, no incremental cache.
 [profile.dev]
 debug = 0
@@ -32,3 +29,6 @@ incremental = false
 opt-level = 3
 [profile.dev.package.blake2]
 opt-level = 3
+
+[dev-dependencies]
+reqwest = { version = "0.13", default-features = false, features = ["native-tls", "json"] }

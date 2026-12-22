@@ -1,5 +1,8 @@
 //! Exact money. Amounts are whole numbers of the smallest unit (cents), never fractions.
 
+use crate::error::{AppError, Result};
+use crate::ui::select;
+use maud::Markup;
 use std::collections::BTreeMap;
 
 /// Currency codes offered, with the number of decimals each one uses.
@@ -84,6 +87,21 @@ pub fn sums<'a>(amounts: impl Iterator<Item = (&'a str, i64)>) -> String {
 pub fn divide(value: i128, by: i128) -> i128 {
     let half = if value < 0 { -by / 2 } else { by / 2 };
     (value + half) / by
+}
+
+pub fn amount(value: &str, label: &str, decimals: u32) -> Result<i64> {
+    parse(value, decimals).ok_or_else(|| {
+        let example = if decimals == 0 { "1234".to_owned() } else { format!("1234.{}", &"567"[..decimals as usize]) };
+        AppError::invalid(format!("{label} must be a number like {example}, without commas"))
+    })
+}
+
+pub fn currency_decimals(currency: &str) -> Result<u32> {
+    decimals(currency).ok_or_else(|| AppError::invalid("Choose a currency from the list"))
+}
+
+pub fn currency_select(chosen: &str) -> Markup {
+    select("Currency", "currency", &CURRENCIES.map(|(code, _)| (code, code)), chosen)
 }
 
 #[cfg(test)]

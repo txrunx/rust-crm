@@ -2,7 +2,8 @@
 
 use super::*;
 use crate::clients::party_fields;
-use crate::input::{currency_select, select_id};
+use crate::input::select_id;
+use crate::money::currency_select;
 use crate::export::{csv_file, Cell::{Plain, Text}};
 use crate::ui::{badge, bare, confirm, error_text, field, heading, stat, textarea, Page, PageResult, Visitor};
 use axum::extract::Query;
