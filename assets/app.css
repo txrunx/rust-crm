@@ -164,7 +164,7 @@ details .diff { margin-top: .75rem; }
 form:has(option[value=tcp]:checked) .web-only { display: none; }
 
 @media (max-width: 760px) {
-  .shell { grid-template-columns: minmax(0, 1fr); }
+  .shell { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto 1fr; }
   .sidebar { position: static; height: auto; flex-direction: row; flex-wrap: wrap; align-items: center; padding: .7rem; }
   .sidebar .brand { width: 100%; padding: 0 .4rem .4rem; }
   .sidebar a, .sidebar button { width: auto; }
@@ -223,3 +223,6 @@ input[type="file"] { padding: .6rem; }
 .amount { width: 88px !important; display: inline-block !important; margin: 0 !important; text-align: right; } .plain { font-weight: 400; }
 .labels { display: grid; grid-template-columns: repeat(auto-fill, minmax(230px, 1fr)); gap: 10px; } .labels > div { display: flex; gap: .6rem; align-items: center; background: #fff; color: #111; border: 1px dashed #999; padding: .4rem; break-inside: avoid; overflow-wrap: anywhere; } .labels img { width: 88px; height: 88px; flex: none; } .labels b { display: block; }
 .scroll td:first-child { min-width: 7.5rem; }
+.paper-row { display: grid; grid-template-columns: 64px minmax(0, 1fr); gap: 1rem; padding: .9rem 1rem; } .paper-row img, .paper-row a > span { display: block; width: 64px; height: 84px; object-fit: cover; object-position: top; border-radius: 4px; border: 1px solid var(--line); background: var(--line); } .paper-row h2 { font-size: 1.02rem; margin: 0; overflow-wrap: anywhere; } .paper-row p { margin-top: .25rem; overflow-wrap: anywhere; }
+.tag { display: inline-block; padding: .05rem .5rem; border: 1px solid var(--line); border-radius: 99px; font-size: .82rem; } mark { background: #ffe08a; color: #111; border-radius: 2px; }
+.first-page { display: block; width: 100%; border: 1px solid var(--line); border-radius: 8px; margin-bottom: 1rem; background: #fff; } .filters details { margin-bottom: .75rem; } .filters p { margin: .3rem 0; overflow-wrap: anywhere; }
